@@ -47,6 +47,8 @@ See [Security Boundary](protocol/patterns/security-boundary.md) for the full dec
 
 **Score: 9/9 attacks deflected** in the first day of operation.
 
+**Full case studies with mitigation strategies:** [SECURITY-CASES.md](SECURITY-CASES.md)
+
 ## Reporting
 
 If you discover a security issue with the protocol or a new attack vector:
